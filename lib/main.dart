@@ -83,4 +83,10 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  static const Color bgDark = Color
+  static const Color bgDark = Color(0xFF121212);
+
+  @override
+  Widget build(BuildContext context) {
+    return const Scaffold(backgroundColor: bgDark);
+  }
+}
