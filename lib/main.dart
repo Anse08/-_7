@@ -465,7 +465,8 @@ class _HomeScreenState extends State<HomeScreen> {
         ? _monthExpenses.length
         : monthDebts.where((debt) => !debt.isPaid).length;
     final highest = isExpenseTab ? _highestExpense : debtTotal;
-    final average = isExpenseTab ? _dailyAverage : (count == 0 ? 0 : debtTotal / count);
+    final average =
+        isExpenseTab ? _dailyAverage : (count == 0 ? 0.0 : debtTotal / count);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
